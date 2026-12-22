@@ -124,6 +124,10 @@ Maintenance is best-effort, in the maintainer's spare time: no SLA, no
 guaranteed response time, and resolver fixes ship when they ship. The
 bug-report template lists what a useful report contains.
 
+## Project scope & brand independence
+
+VideoGrab is an independent, open-source local tool (GPL-3.0). While its product overview and privacy policy pages are hosted on `siflie.com/videograb/` and listed as a launch on SI Fly, VideoGrab is maintained separately from the SI Fly directory itself: there is no shared user account system, no backend data sharing, and no cross-site tracking between the extension/desktop app and SI Fly.
+
 ## License
 
 GPL-3.0 — see `LICENSE`. Bundled third-party code (mux.js, Apache-2.0)
@@ -172,3 +176,7 @@ Firefox 版可通过 [Firefox Add-ons (AMO)](https://addons.mozilla.org/addon/vi
 
 维护为业余时间 best-effort：无 SLA，带公开可复现链接的 bug 报告最
 容易被修。
+
+## 项目独立性与品牌边界
+
+VideoGrab 是独立的开源本地工具（GPL-3.0）。虽然其产品说明与隐私政策页面托管于 `siflie.com/videograb/` 并在 SI Fly 目录中作为条目展示，但在源码、发布与运行数据层面与 SI Fly 目录站保持隔离：没有共享账号体系，无后端数据互通，也不存在跨站追踪。
